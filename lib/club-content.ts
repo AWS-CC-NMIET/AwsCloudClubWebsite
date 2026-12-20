@@ -23,8 +23,8 @@ export const CLUB = {
   instagramUrl: "https://www.instagram.com/aws.sbg_nmiet/",
   linkedinUrl: "https://www.linkedin.com/company/aws-student-builder-group-nmiet/",
   region: "ap-south-1 (Mumbai)",
-  /** Last verified Meetup member count (1,252 on 2026-10-11) — shown only until the live count loads. */
-  fallbackMemberCount: 1250,
+  /** Last verified Meetup member count (1,659) — shown only until the live count loads. */
+  fallbackMemberCount: 1659,
 } as const
 
 export type PillarIcon = "cloud" | "rocket" | "sparkles"
@@ -226,10 +226,10 @@ export const FALLBACK_EVENTS: FallbackEvent[] = [
     date: "13 October 2026",
     dateTime: "2026-10-13T10:30:00+05:30",
     location: "Nutan Maharashtra Institute of Engineering & Technology",
-    attendees: 143,
+    attendees: 399,
     eventUrl: "https://www.meetup.com/aws-sbg-at-nutan-maharashtra-inst-of-engineering-and-tech/events/316840541/",
     imageUrl: null,
-    isPast: false,
+    isPast: true,
   },
   {
     id: "314129944",
@@ -295,6 +295,29 @@ export const FALLBACK_EVENTS: FallbackEvent[] = [
     attendees: 256,
     eventUrl: "https://www.meetup.com/aws-sbg-at-nutan-maharashtra-inst-of-engineering-and-tech/events/316182060/",
     imageUrl: "https://secure.meetupstatic.com/photos/event/1/f/7/4/highres_534308052.jpeg",
+    isPast: true,
+  },
+  // Temporary placeholder entries — replace TBD values once verified Meetup details are available.
+  {
+    id: "TBD-vpc-hands-on-2026-10-25",
+    title: "VPC Hands-on",
+    date: "25 October 2026",
+    dateTime: "2026-10-25T00:00:00",
+    location: "TBD",
+    attendees: 0,
+    eventUrl: CLUB.meetupUrl,
+    imageUrl: null,
+    isPast: true,
+  },
+  {
+    id: "TBD-coffee-and-cloud-2026-12-13",
+    title: "Coffee & Cloud",
+    date: "13 December 2026",
+    dateTime: "2026-12-13T00:00:00",
+    location: "TBD",
+    attendees: 0,
+    eventUrl: CLUB.meetupUrl,
+    imageUrl: null,
     isPast: true,
   },
 ]
