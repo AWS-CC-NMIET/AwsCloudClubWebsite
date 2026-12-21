@@ -23,8 +23,8 @@ export const CLUB = {
   instagramUrl: "https://www.instagram.com/aws.sbg_nmiet/",
   linkedinUrl: "https://www.linkedin.com/company/aws-student-builder-group-nmiet/",
   region: "ap-south-1 (Mumbai)",
-  /** Last verified Meetup member count (1,252 on 2026-10-11) — shown only until the live count loads. */
-  fallbackMemberCount: 1250,
+  /** Last verified Meetup member count (1,662 on 2026-12-21, rounded down) — shown only until the live count loads. */
+  fallbackMemberCount: 1650,
 } as const
 
 export type PillarIcon = "cloud" | "rocket" | "sparkles"
@@ -218,18 +218,41 @@ export interface FallbackEvent {
   isPast: boolean
 }
 
-/** Real events from Meetup (snapshot 2026-10-11) — shown only when Meetup is unreachable. */
+/** Real events from Meetup (snapshot 2026-12-21) — shown only when Meetup is unreachable. */
 export const FALLBACK_EVENTS: FallbackEvent[] = [
+  {
+    id: "317771526",
+    title: "Coffee & Cloud",
+    date: "13 December 2026",
+    dateTime: "2026-12-13T10:00:00+05:30",
+    location: "Online event",
+    attendees: 54,
+    eventUrl: "https://www.meetup.com/aws-sbg-at-nutan-maharashtra-inst-of-engineering-and-tech/events/317771526/",
+    // No event banner on Meetup (highres_533986833 is the group's cover photo).
+    imageUrl: null,
+    isPast: true,
+  },
+  {
+    id: "317057988",
+    title: "Build Your Own Network on AWS: VPC Hands-on",
+    date: "25 October 2026",
+    dateTime: "2026-10-25T11:00:00+05:30",
+    location: "Online event",
+    attendees: 104,
+    eventUrl: "https://www.meetup.com/aws-sbg-at-nutan-maharashtra-inst-of-engineering-and-tech/events/317057988/",
+    imageUrl: "https://secure.meetupstatic.com/photos/event/d/5/3/highres_536703411.jpeg",
+    isPast: true,
+  },
   {
     id: "316840541",
     title: "Cloud Security with AWS IAM",
     date: "13 October 2026",
     dateTime: "2026-10-13T10:30:00+05:30",
     location: "Nutan Maharashtra Institute of Engineering & Technology",
-    attendees: 143,
+    attendees: 399,
     eventUrl: "https://www.meetup.com/aws-sbg-at-nutan-maharashtra-inst-of-engineering-and-tech/events/316840541/",
     imageUrl: null,
-    isPast: false,
+    isPast: true,
   },
   {
     id: "314129944",
