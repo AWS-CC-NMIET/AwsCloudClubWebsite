@@ -30,6 +30,8 @@ import {
   Github,
   Globe,
   Grid3x3,
+  Hammer,
+  HardDrive,
   Key,
   KeyRound,
   Layers,
@@ -38,6 +40,7 @@ import {
   Mail,
   MemoryStick,
   Network,
+  Radar,
   Route,
   ScanSearch,
   Search,
@@ -48,6 +51,7 @@ import {
   Waves,
   Webhook,
   Workflow,
+  Wrench,
   X,
   Zap,
   type LucideIcon,
@@ -96,6 +100,10 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
   "AWS WAF": ShieldCheck,
   "Amazon ElastiCache": MemoryStick,
   "AWS Backup": ArchiveRestore,
+  "AWS CodeBuild": Hammer,
+  "Amazon EFS": HardDrive,
+  "AWS Systems Manager": Wrench,
+  "AWS X-Ray": Radar,
 }
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
